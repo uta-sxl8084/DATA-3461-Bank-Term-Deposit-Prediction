@@ -1,0 +1,4 @@
+,raw pdays,flag + cleaned pdays
+Logistic regression,0.4514,0.4494
+Random forest,0.4748,0.4757
+Gradient boosting,0.4725,0.4778

@@ -1,0 +1,6 @@
+,,n,yes rate,recall,precision
+poutcome,failure,618.0,0.162,0.75,0.391
+poutcome,nonexistent,5358.0,0.088,0.491,0.418
+poutcome,success,201.0,0.627,0.992,0.658
+contact,cellular,3898.0,0.152,0.664,0.467
+contact,telephone,2279.0,0.046,0.365,0.404

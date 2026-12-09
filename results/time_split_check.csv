@@ -1,0 +1,6 @@
+,0
+"yes rate, first 80%",0.064
+"yes rate, last 20%",0.308
+PR-AUC on later period,0.446
+ROC-AUC on later period,0.653
+PR-AUC random split (test),0.496

@@ -1,0 +1,19 @@
+{
+  "selected_model": "Gradient boosting",
+  "best_params": {
+    "class_weight": null,
+    "l2_regularization": 1.0,
+    "learning_rate": 0.03,
+    "max_iter": 200,
+    "max_leaf_nodes": 31
+  },
+  "threshold": 0.1742,
+  "test": {
+    "PR-AUC": 0.496,
+    "ROC-AUC": 0.819,
+    "Accuracy": 0.876,
+    "Precision": 0.461,
+    "Recall": 0.619,
+    "F1": 0.529
+  }
+}

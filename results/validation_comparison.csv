@@ -1,0 +1,5 @@
+,CV PR-AUC,PR-AUC,ROC-AUC,Accuracy,Precision,Recall,F1
+Baseline (always no),,0.113,0.5,0.887,0.0,0.0,0.0
+Logistic regression,0.449,0.449,0.794,0.898,0.652,0.21,0.317
+Random forest,0.465,0.476,0.803,0.898,0.638,0.22,0.327
+Gradient boosting,0.469,0.478,0.804,0.899,0.653,0.23,0.34

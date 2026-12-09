@@ -1,0 +1,4 @@
+,PR-AUC without duration,PR-AUC with duration,ROC-AUC without duration,ROC-AUC with duration
+Logistic regression,0.449,0.587,0.794,0.934
+Random forest,0.476,0.657,0.803,0.94
+Gradient boosting,0.478,0.655,0.804,0.947
